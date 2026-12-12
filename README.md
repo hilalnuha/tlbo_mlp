@@ -64,6 +64,23 @@ TLBO treats that vector as a learner and minimizes the training loss:
 
 TLBO needs no crossover, mutation, or inertia settings; only `pop_size` and `n_iter`.
 
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@inproceedings{rahman2026tlbo,
+  title     = {Teaching-Learning-Based Optimization ({TLBO}) \& Multi-Layer Perceptron ({MLP})},
+  author    = {Rahman, Sheina Fathur and Nuha, Hilal H. and Utomo, Rio Guntur and
+               Yasirandi, Rahmat and Istiqfarri, Ayu Qatrunnada and Sofi, Khalis and
+               Sutiyo, Sutiyo and Dawani, Febri},
+  booktitle = {Proceedings of the IEEE International Conference on Communication,
+               Networks and Satellite (COMNETSAT)},
+  year      = {2026},
+  publisher = {IEEE}
+}
+```
+
 ## License
 
 MIT
